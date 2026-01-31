@@ -80,3 +80,23 @@ MyAnimeList for the anime database
 This is a learning-based project created to improve frontend development skills and API integration.
 More features will be added as the project evolves.
 
+### Screenshots
+
+ <img width="1917" height="1032" alt="image" src="https://github.com/user-attachments/assets/7a0a0f5e-64ea-4f28-999a-a09c8e7e78f7" />
+
+
+ <img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/e0a3892d-0926-4881-b500-2a3e7c135f06" />
+
+
+ <img width="1915" height="1035" alt="image" src="https://github.com/user-attachments/assets/b0efdfb8-33d9-4677-9166-63ff6d82b1b1" />
+
+
+ <img width="1919" height="1025" alt="image" src="https://github.com/user-attachments/assets/347a9f43-715a-49c4-99e9-432756b6150c" />
+
+
+ ###
+
+
+
+
+
