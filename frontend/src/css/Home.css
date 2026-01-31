@@ -1,0 +1,97 @@
+/* Fullscreen Hero */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 75vh;
+  overflow: hidden;
+  font-family: "Orbitron", sans-serif; /* Hero uses bold futuristic font */
+}
+
+.hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 20%;
+  left: 5%;
+  color: white;
+  max-width: 600px;
+  z-index: 2;
+  font-family: "Poppins", sans-serif; /* Readable text */
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  font-family: "Orbitron", sans-serif; /* Bold futuristic for heading */
+}
+
+.hero-content p {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+  font-family: "Poppins", sans-serif; /* Normal clean font for description */
+}
+
+.watchlist-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(229, 9, 20, 0.9);
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.6);
+  font-family: "Poppins", sans-serif; /* Buttons clean readable */
+}
+
+.watchlist-btn:hover {
+  background: #b20710;
+  box-shadow: 0 0 20px rgba(229, 9, 20, 0.9);
+  transform: scale(1.05);
+}
+
+/* Anime Rows */
+.anime-row {
+  position: relative;
+  top: -80px; /* pull upwards */
+  padding: 0 20px;
+  margin-bottom: 40px;
+  z-index: 5;
+}
+
+.anime-row h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  color: #fff;
+  font-family: "Orbitron", sans-serif; /* Anime row titles bold futuristic */
+}
+
+.anime-row-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+  font-family: "Poppins", sans-serif; /* Card text clean */
+}
+
+/* General Page Styling */
+.home {
+  background: #000;
+  min-height: 100vh;
+  color: #fff;
+  padding-top: 0;
+}
+
+.error {
+  color: #ff4444;
+  margin: 10px 0;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
